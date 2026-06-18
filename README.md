@@ -59,6 +59,6 @@ Sem instalar nada, dá para rodar no navegador no [OnlineGDB](https://www.online
 
 ## 👤 Autor
 
-**[Seu Nome aqui]** — projeto de estudo de programação em C.
+**Maicon Cubero** — projeto de estudo de programação em C.
 
 *Sinta-se à vontade para clonar, rodar e adaptar.*
