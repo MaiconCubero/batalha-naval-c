@@ -110,11 +110,11 @@ int main() {
         scanf("%d %d", &linhaTiro, &colunaTiro);
 
         if (tabuleiro[linhaTiro][colunaTiro] == 'N') {
-            printf("Acertou!\n");
+            printf("Acertou miseravel!\n");
             tabuleiro[linhaTiro][colunaTiro] = 'X';
             acertos++;
         } else if (tabuleiro[linhaTiro][colunaTiro] == '~') {
-            printf("Agua!\n");
+            printf("Errouu!\n");
             tabuleiro[linhaTiro][colunaTiro] = 'o';
         } else {
             printf("Voce ja atirou aqui!\n");
